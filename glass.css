@@ -115,3 +115,13 @@ h1,h2{font-weight:720;letter-spacing:-.052em}
 @media(forced-colors:active){
   .header-inner,.btn,.menu,#primary-nav a[aria-current=page]{border:1px solid ButtonText}
 }
+
+/* Keep partial rows centered without changing the original tile size. */
+.client-strip .logo-grid{display:flex;flex-wrap:wrap;justify-content:center;--client-gap:.7rem;gap:var(--client-gap)}
+.client-strip .logo-grid>li{flex:0 0 calc((100% - 5 * var(--client-gap))/6);min-width:0}
+.client-strip .logo-grid>li:nth-child(n+7)>img{padding-inline:4%}
+.client-wordmark{display:flex;gap:.36em;align-items:center;justify-content:center;width:100%;color:#14274d;font-weight:750;font-size:clamp(.625rem,1.5vw,1.3rem);white-space:nowrap}
+.client-wordmark img{width:1.45em;aspect-ratio:1;object-fit:contain}
+.client-wordmark--sbi{font-size:clamp(.85rem,2.2vw,1.85rem);color:#192353}
+.client-wordmark--sbi img{width:1.2em}
+@media(max-width:760px){.client-strip .logo-grid>li{flex-basis:calc((100% - 2 * var(--client-gap))/3)}}
