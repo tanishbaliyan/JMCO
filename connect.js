@@ -1,7 +1,7 @@
 (() => {
   const channels = [
     { id: 'email', label: 'Email', url: 'mailto:management@jmcbpo.com' },
-    { id: 'whatsapp', label: 'WhatsApp', url: 'https://wa.me/919212222221' },
+    { id: 'whatsapp', label: 'WhatsApp', url: 'https://wa.me/919560724026' },
     { id: 'facebook', label: 'Facebook', url: '' },
     { id: 'instagram', label: 'Instagram', url: '' },
   ];
