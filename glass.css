@@ -43,7 +43,7 @@ h1,h2{font-weight:720;letter-spacing:-.052em}
     backdrop-filter:blur(24px) saturate(1.35);
   }
 }
-.brand{border-radius:.95rem}
+.brand{border-radius:999px}
 .brand picture{display:block}
 @media(prefers-color-scheme:dark){
   .brand{background:var(--surface);box-shadow:inset 0 0 0 1px var(--keyline)}
