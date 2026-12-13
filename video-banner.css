@@ -1,0 +1,13 @@
+.jmc-video {
+  position:relative;aspect-ratio:1200/382;overflow:hidden;margin-block:0 .8rem;
+  border:1px solid var(--keyline);border-radius:1.38rem;background:var(--material);
+}
+.jmc-video video {display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.jmc-video__hit-area {
+  position:absolute;inset:0;width:100%;height:100%;appearance:none;
+  padding:0;border:0;border-radius:inherit;background:transparent;cursor:pointer;
+}
+.jmc-video__hit-area:focus-visible {outline:3px solid var(--focus);outline-offset:-5px}
+@media(max-width:700px){
+  .jmc-video {aspect-ratio:2.05;border-radius:1.1rem;margin-block-end:.62rem}
+}
