@@ -44,6 +44,10 @@ h1,h2{font-weight:720;letter-spacing:-.052em}
   }
 }
 .brand{border-radius:.95rem}
+.brand picture{display:block}
+@media(prefers-color-scheme:dark){
+  .brand{background:var(--surface);box-shadow:inset 0 0 0 1px var(--keyline)}
+}
 #primary-nav{gap:.2rem}
 #primary-nav a{border:1px solid transparent;border-radius:999px;padding:.43rem .8rem}
 #primary-nav a:hover{border-color:var(--keyline)}
